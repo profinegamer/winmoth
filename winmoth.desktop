@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=WinMoth
+Comment=Windows games and apps on Arch Linux — no VM, near-native performance
+Exec=winmoth
+Icon=winmoth
+Terminal=false
+Categories=Game;
+Keywords=wine;proton;windows;games;bottles;
